@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T17:25:42.111377+00:00",
-  "count": 7,
+  "generated_at": "2026-11-29T01:47:01.453534+00:00",
+  "count": 8,
   "firms": [
     "Sequoia",
     "a16z",
@@ -57,6 +57,15 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8421413",
       "cos": false,
       "id": "vc:Sequoia:https://stripe.com/jobs/search?gh_jid=8421413"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Chief of Staff to the President",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
+      "cos": true,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/securityscorecard/jobs/8423133"
     },
     {
       "firm": "Sequoia",
