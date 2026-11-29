@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:25:11.562811+00:00",
-  "count": 7,
+  "generated_at": "2026-11-29T17:29:52.780392+00:00",
+  "count": 8,
   "firms": [
     "Sequoia",
     "a16z",
@@ -12,10 +12,6 @@
     "Founders Fund"
   ],
   "failures": [
-    {
-      "firm": "Lightspeed",
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
-    },
     {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
@@ -43,6 +39,15 @@
       "url": "https://jobs.generalcatalyst.com/companies/stripe/jobs/100962402-product-strategy-operations-crypto-s-o#content",
       "cos": false,
       "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/stripe/jobs/100962402-product-strategy-operations-crypto-s-o#content"
+    },
+    {
+      "firm": "Lightspeed",
+      "company": "Lightspeed",
+      "title": "Business Operations",
+      "location": "",
+      "url": "https://stripe.com/jobs/search?gh_jid=8421413",
+      "cos": false,
+      "id": "vc:Lightspeed:https://stripe.com/jobs/search?gh_jid=8421413"
     },
     {
       "firm": "Sequoia",
