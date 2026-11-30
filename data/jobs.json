@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T12:51:01.916384+00:00",
-  "count": 6,
+  "generated_at": "2026-11-30T22:06:15.334467+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -25,38 +25,11 @@
     {
       "firm": "Sequoia",
       "company": "Sequoia",
-      "title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/verkada/jobs/5308613007"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Business Operations",
-      "location": "",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421413",
-      "cos": false,
-      "id": "vc:Sequoia:https://stripe.com/jobs/search?gh_jid=8421413"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
       "title": "Chief of Staff to the President",
       "location": "",
       "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
       "cos": true,
       "id": "vc:Sequoia:https://job-boards.greenhouse.io/securityscorecard/jobs/8423133"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Product Strategy & Operations, Crypto S&O",
-      "location": "",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421263",
-      "cos": false,
-      "id": "vc:Sequoia:https://stripe.com/jobs/search?gh_jid=8421263"
     },
     {
       "firm": "Thrive",
