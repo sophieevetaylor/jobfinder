@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T02:21:21.036814+00:00",
-  "count": 5,
+  "generated_at": "2026-11-30T12:51:01.916384+00:00",
+  "count": 6,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,6 +22,15 @@
     }
   ],
   "jobs": [
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/verkada/jobs/5308613007"
+    },
     {
       "firm": "Sequoia",
       "company": "Sequoia",
