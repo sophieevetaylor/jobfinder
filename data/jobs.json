@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:29:52.780392+00:00",
-  "count": 8,
+  "generated_at": "2026-11-30T02:21:21.036814+00:00",
+  "count": 5,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,33 +22,6 @@
     }
   ],
   "jobs": [
-    {
-      "firm": "General Catalyst",
-      "company": "General Catalyst",
-      "title": "Business Operations",
-      "location": "South San Francisco, CA, USA",
-      "url": "https://jobs.generalcatalyst.com/companies/stripe/jobs/100962399-business-operations#content",
-      "cos": false,
-      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/stripe/jobs/100962399-business-operations#content"
-    },
-    {
-      "firm": "General Catalyst",
-      "company": "General Catalyst",
-      "title": "Product Strategy & Operations, Crypto S&O",
-      "location": "New York, NY, USA",
-      "url": "https://jobs.generalcatalyst.com/companies/stripe/jobs/100962402-product-strategy-operations-crypto-s-o#content",
-      "cos": false,
-      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/stripe/jobs/100962402-product-strategy-operations-crypto-s-o#content"
-    },
-    {
-      "firm": "Lightspeed",
-      "company": "Lightspeed",
-      "title": "Business Operations",
-      "location": "",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421413",
-      "cos": false,
-      "id": "vc:Lightspeed:https://stripe.com/jobs/search?gh_jid=8421413"
-    },
     {
       "firm": "Sequoia",
       "company": "Sequoia",
