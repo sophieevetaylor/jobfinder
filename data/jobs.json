@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:06:15.334467+00:00",
+  "generated_at": "2026-12-01T09:40:56.313460+00:00",
   "count": 3,
   "firms": [
     "Sequoia",
@@ -25,11 +25,11 @@
     {
       "firm": "Sequoia",
       "company": "Sequoia",
-      "title": "Chief of Staff to the President",
+      "title": "Senior Manager, Revenue Strategy & Operations",
       "location": "",
-      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
-      "cos": true,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/securityscorecard/jobs/8423133"
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8417622",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/reddit/jobs/8417622"
     },
     {
       "firm": "Thrive",
