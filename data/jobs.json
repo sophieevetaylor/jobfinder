@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T06:38:21.670253+00:00",
-  "count": 2,
+  "generated_at": "2026-12-02T16:32:35.085149+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -13,6 +13,10 @@
   ],
   "failures": [
     {
+      "firm": "Lightspeed",
+      "error": "Page.goto: net::ERR_TIMED_OUT at https://jobs.lsvp.com/jobs\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
+    },
+    {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
     },
@@ -23,22 +27,13 @@
   ],
   "jobs": [
     {
-      "firm": "Thrive",
-      "company": "Thrive",
-      "title": "Strategy & Operations Partner, Business Recruiting",
-      "location": "San Francisco, CA, USA",
-      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/101545116-strategy-operations-partner-business-recruiting#content",
-      "cos": false,
-      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/101545116-strategy-operations-partner-business-recruiting#content"
-    },
-    {
-      "firm": "a16z",
-      "company": "Whatnot",
-      "title": "Director, Strategic Finance",
-      "location": "Salary range USD 300,000 - 360,000 / yearRemoteSan Francisco, California, United StatesPosted 1 day ago",
-      "url": "https://portfoliojobs.a16z.com/jobs/whatnot",
-      "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/whatnot"
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Chief of Staff to the President",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
+      "cos": true,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/securityscorecard/jobs/8423133"
     }
   ]
 }
