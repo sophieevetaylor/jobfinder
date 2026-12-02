@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T20:19:36.795362+00:00",
-  "count": 3,
+  "generated_at": "2026-12-02T06:38:21.670253+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -23,15 +23,6 @@
   ],
   "jobs": [
     {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Senior Manager, Revenue Strategy & Operations",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8417622",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/reddit/jobs/8417622"
-    },
-    {
       "firm": "Thrive",
       "company": "Thrive",
       "title": "Strategy & Operations Partner, Business Recruiting",
@@ -44,7 +35,7 @@
       "firm": "a16z",
       "company": "Whatnot",
       "title": "Director, Strategic Finance",
-      "location": "Salary range USD 300,000 - 360,000 / yearRemoteSan Francisco, California, United StatesPosted less than 1 day ago",
+      "location": "Salary range USD 300,000 - 360,000 / yearRemoteSan Francisco, California, United StatesPosted 1 day ago",
       "url": "https://portfoliojobs.a16z.com/jobs/whatnot",
       "cos": false,
       "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/whatnot"
