@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T11:02:55.046291+00:00",
-  "count": 3,
+  "generated_at": "2026-12-03T20:50:15.470318+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -32,22 +32,13 @@
       "id": "vc:a16z:https://job-boards.greenhouse.io/cssmerge/jobs/8969326002"
     },
     {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Business Operations Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009",
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "Marketing Strategy & Operations Business Partner, OCMO",
+      "location": "United States; Remote",
+      "url": "https://jobs.thrivecap.com/companies/stripe/jobs/101899127-marketing-strategy-operations-business-partner-ocmo#content",
       "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Chief of Staff to the President",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
-      "cos": true,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/securityscorecard/jobs/8423133"
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/stripe/jobs/101899127-marketing-strategy-operations-business-partner-ocmo#content"
     }
   ]
 }
