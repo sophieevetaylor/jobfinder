@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:30:50.056589+00:00",
+  "generated_at": "2026-12-04T17:47:24.352438+00:00",
   "count": 2,
   "firms": [
     "Sequoia",
@@ -32,13 +32,13 @@
       "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/reducto"
     },
     {
-      "firm": "Thrive",
-      "company": "Thrive",
-      "title": "Marketing Strategy & Operations Business Partner, OCMO",
-      "location": "United States; Remote",
-      "url": "https://jobs.thrivecap.com/companies/stripe/jobs/101899127-marketing-strategy-operations-business-partner-ocmo#content",
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Business Operations Manager",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009",
       "cos": false,
-      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/stripe/jobs/101899127-marketing-strategy-operations-business-partner-ocmo#content"
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009"
     }
   ]
 }
