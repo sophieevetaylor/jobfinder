@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T03:51:05.047251+00:00",
-  "count": 1,
+  "generated_at": "2026-12-04T10:30:50.056589+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,6 +22,15 @@
     }
   ],
   "jobs": [
+    {
+      "firm": "a16z",
+      "company": "Reducto",
+      "title": "Business Operations Associate",
+      "location": "Salary range USD 100,000 - 140,000 / yearSan Francisco, California, United StatesPosted less than 1 day ago",
+      "url": "https://portfoliojobs.a16z.com/jobs/reducto",
+      "cos": false,
+      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/reducto"
+    },
     {
       "firm": "Thrive",
       "company": "Thrive",
