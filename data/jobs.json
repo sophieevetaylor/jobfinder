@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:45:07.053828+00:00",
-  "count": 1,
+  "generated_at": "2026-12-05T11:27:43.524540+00:00",
+  "count": 0,
   "firms": [
     "Sequoia",
     "a16z",
@@ -13,10 +13,6 @@
   ],
   "failures": [
     {
-      "firm": "Lightspeed",
-      "error": "Page.goto: net::ERR_TIMED_OUT at https://jobs.lsvp.com/jobs\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
-    },
-    {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
     },
@@ -25,15 +21,5 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": [
-    {
-      "firm": "a16z",
-      "company": "OpenAI",
-      "title": "Lead, Cash Planning & Strategic Operations",
-      "location": "Salary range USD 216,000 - 240,000 / yearRemoteSan Francisco, California, United StatesPosted 1 day ago",
-      "url": "https://portfoliojobs.a16z.com/jobs/openai",
-      "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/openai"
-    }
-  ]
+  "jobs": []
 }
