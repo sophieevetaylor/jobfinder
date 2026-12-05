@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T17:47:24.352438+00:00",
-  "count": 2,
+  "generated_at": "2026-12-05T02:45:07.053828+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -13,6 +13,10 @@
   ],
   "failures": [
     {
+      "firm": "Lightspeed",
+      "error": "Page.goto: net::ERR_TIMED_OUT at https://jobs.lsvp.com/jobs\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
+    },
+    {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
     },
@@ -24,21 +28,12 @@
   "jobs": [
     {
       "firm": "a16z",
-      "company": "Reducto",
-      "title": "Business Operations Associate",
-      "location": "Salary range USD 100,000 - 140,000 / yearSan Francisco, California, United StatesPosted less than 1 day ago",
-      "url": "https://portfoliojobs.a16z.com/jobs/reducto",
+      "company": "OpenAI",
+      "title": "Lead, Cash Planning & Strategic Operations",
+      "location": "Salary range USD 216,000 - 240,000 / yearRemoteSan Francisco, California, United StatesPosted 1 day ago",
+      "url": "https://portfoliojobs.a16z.com/jobs/openai",
       "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/reducto"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Business Operations Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009"
+      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/openai"
     }
   ]
 }
