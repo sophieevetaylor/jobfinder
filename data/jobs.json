@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:27:43.524540+00:00",
-  "count": 0,
+  "generated_at": "2026-12-05T17:50:13.254035+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,15 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "Lead, Cash Planning & Strategic Operations",
+      "location": "San Francisco, CA, USA",
+      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102095491-lead-cash-planning-strategic-operations#content",
+      "cos": false,
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102095491-lead-cash-planning-strategic-operations#content"
+    }
+  ]
 }
