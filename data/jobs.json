@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T01:59:48.571595+00:00",
-  "count": 1,
+  "generated_at": "2026-12-06T11:18:32.250308+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,6 +22,15 @@
     }
   ],
   "jobs": [
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Business Operations Manager",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009"
+    },
     {
       "firm": "Thrive",
       "company": "Thrive",
