@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:33:45.932843+00:00",
+  "generated_at": "2026-12-07T22:36:07.692777+00:00",
   "count": 1,
   "firms": [
     "Sequoia",
@@ -23,13 +23,13 @@
   ],
   "jobs": [
     {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Business Operations Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009",
+      "firm": "General Catalyst",
+      "company": "General Catalyst",
+      "title": "Strategic Finance Lead",
+      "location": "New York, USA",
+      "url": "https://jobs.generalcatalyst.com/companies/traba-2/jobs/102199764-strategic-finance-lead#content",
       "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4531577009"
+      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/traba-2/jobs/102199764-strategic-finance-lead#content"
     }
   ]
 }
