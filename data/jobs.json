@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:53:47.838230+00:00",
-  "count": 0,
+  "generated_at": "2026-12-08T21:13:29.054330+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,15 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "Director, Strategic Finance",
+      "location": "New York, NY, USA",
+      "url": "https://jobs.thrivecap.com/companies/nourish/jobs/102309077-director-strategic-finance#content",
+      "cos": false,
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/nourish/jobs/102309077-director-strategic-finance#content"
+    }
+  ]
 }
