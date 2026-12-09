@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T21:13:29.054330+00:00",
-  "count": 1,
+  "generated_at": "2026-12-09T05:14:31.791824+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,6 +22,15 @@
     }
   ],
   "jobs": [
+    {
+      "firm": "General Catalyst",
+      "company": "General Catalyst",
+      "title": "Associate | Regional Strategy & Operations",
+      "location": "",
+      "url": "https://co.linkedin.com/jobs/view/associate-regional-strategy-operations-at-f%C3%A9lix-4497569942?utm_source=General+Catalyst+job+board&utm_medium=getro.com&gh_src=General+Catalyst+job+board",
+      "cos": false,
+      "id": "vc:General Catalyst:https://co.linkedin.com/jobs/view/associate-regional-strategy-operations-at-f%C3%A9lix-4497569942?utm_source=General+Catalyst+job+board&utm_medium=getro.com&gh_src=General+Catalyst+job+board"
+    },
     {
       "firm": "Thrive",
       "company": "Thrive",
