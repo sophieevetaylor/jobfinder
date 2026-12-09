@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T05:14:31.791824+00:00",
-  "count": 2,
+  "generated_at": "2026-12-09T15:52:35.603557+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -25,20 +25,11 @@
     {
       "firm": "General Catalyst",
       "company": "General Catalyst",
-      "title": "Associate | Regional Strategy & Operations",
-      "location": "",
-      "url": "https://co.linkedin.com/jobs/view/associate-regional-strategy-operations-at-f%C3%A9lix-4497569942?utm_source=General+Catalyst+job+board&utm_medium=getro.com&gh_src=General+Catalyst+job+board",
-      "cos": false,
-      "id": "vc:General Catalyst:https://co.linkedin.com/jobs/view/associate-regional-strategy-operations-at-f%C3%A9lix-4497569942?utm_source=General+Catalyst+job+board&utm_medium=getro.com&gh_src=General+Catalyst+job+board"
-    },
-    {
-      "firm": "Thrive",
-      "company": "Thrive",
-      "title": "Director, Strategic Finance",
-      "location": "New York, NY, USA",
-      "url": "https://jobs.thrivecap.com/companies/nourish/jobs/102309077-director-strategic-finance#content",
-      "cos": false,
-      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/nourish/jobs/102309077-director-strategic-finance#content"
+      "title": "Executive Operations Associate, Office of the CEO",
+      "location": "San Francisco, CA, USA",
+      "url": "https://jobs.generalcatalyst.com/companies/coda-io/jobs/102441313-executive-operations-associate-office-of-the-ceo#content",
+      "cos": true,
+      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/coda-io/jobs/102441313-executive-operations-associate-office-of-the-ceo#content"
     }
   ]
 }
