@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:52:35.603557+00:00",
-  "count": 1,
+  "generated_at": "2026-12-09T23:57:44.497053+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -23,13 +23,22 @@
   ],
   "jobs": [
     {
-      "firm": "General Catalyst",
-      "company": "General Catalyst",
-      "title": "Executive Operations Associate, Office of the CEO",
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "GTM Strategy & Operations, Professional Services",
       "location": "San Francisco, CA, USA",
-      "url": "https://jobs.generalcatalyst.com/companies/coda-io/jobs/102441313-executive-operations-associate-office-of-the-ceo#content",
-      "cos": true,
-      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/coda-io/jobs/102441313-executive-operations-associate-office-of-the-ceo#content"
+      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469173-gtm-strategy-operations-professional-services#content",
+      "cos": false,
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469173-gtm-strategy-operations-professional-services#content"
+    },
+    {
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "Strategy & Operations, Program Manager",
+      "location": "San Francisco, CA, USA",
+      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469193-strategy-operations-program-manager#content",
+      "cos": false,
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469193-strategy-operations-program-manager#content"
     }
   ]
 }
