@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:09:56.191261+00:00",
+  "generated_at": "2026-12-10T17:38:20.525183+00:00",
   "count": 2,
   "firms": [
     "Sequoia",
@@ -23,22 +23,22 @@
   ],
   "jobs": [
     {
-      "firm": "Thrive",
-      "company": "Thrive",
-      "title": "GTM Strategy & Operations, Professional Services",
-      "location": "San Francisco, CA, USA",
-      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469173-gtm-strategy-operations-professional-services#content",
+      "firm": "Lightspeed",
+      "company": "Lightspeed",
+      "title": "Director, Strategic Finance",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/flex/jobs/4762349005",
       "cos": false,
-      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469173-gtm-strategy-operations-professional-services#content"
+      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4762349005"
     },
     {
-      "firm": "Thrive",
-      "company": "Thrive",
-      "title": "Strategy & Operations, Program Manager",
-      "location": "San Francisco, CA, USA",
-      "url": "https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469193-strategy-operations-program-manager#content",
+      "firm": "a16z",
+      "company": "OpenAI",
+      "title": "Investor Relations, Retail",
+      "location": "Salary range USD 293,000 - 325,000 / yearSan Francisco, California, United States, New York, New York, United StatesPost",
+      "url": "https://portfoliojobs.a16z.com/jobs/openai",
       "cos": false,
-      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/openai-3-3b1ed8d5-5b3a-45b4-af49-e30a27910b3b/jobs/102469193-strategy-operations-program-manager#content"
+      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/openai"
     }
   ]
 }
