@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T02:23:57.950254+00:00",
-  "count": 3,
+  "generated_at": "2026-12-11T10:44:39.322474+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -24,30 +24,12 @@
   "jobs": [
     {
       "firm": "a16z",
-      "company": "a16z",
-      "title": "Senior Business Operations Associate, Flexport Capital",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8471232",
-      "cos": false,
-      "id": "vc:a16z:https://job-boards.greenhouse.io/flexport/jobs/8471232"
-    },
-    {
-      "firm": "a16z",
       "company": "Felix",
       "title": "Associate | Regional Strategy & Operations",
       "location": "Salary range USD 70,000 - 85,000 / yearHybridMiamiPosted less than 1 day ago",
       "url": "https://portfoliojobs.a16z.com/jobs/felix",
       "cos": false,
       "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/felix"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Global GTM Strategy Lead (Starlink)",
-      "location": "",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002",
-      "cos": false,
-      "id": "vc:Sequoia:https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002"
     }
   ]
 }
