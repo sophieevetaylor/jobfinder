@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:38:20.525183+00:00",
-  "count": 2,
+  "generated_at": "2026-12-11T02:23:57.950254+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -23,22 +23,31 @@
   ],
   "jobs": [
     {
-      "firm": "Lightspeed",
-      "company": "Lightspeed",
-      "title": "Director, Strategic Finance",
+      "firm": "a16z",
+      "company": "a16z",
+      "title": "Senior Business Operations Associate, Flexport Capital",
       "location": "",
-      "url": "https://job-boards.greenhouse.io/flex/jobs/4762349005",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8471232",
       "cos": false,
-      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4762349005"
+      "id": "vc:a16z:https://job-boards.greenhouse.io/flexport/jobs/8471232"
     },
     {
       "firm": "a16z",
-      "company": "OpenAI",
-      "title": "Investor Relations, Retail",
-      "location": "Salary range USD 293,000 - 325,000 / yearSan Francisco, California, United States, New York, New York, United StatesPost",
-      "url": "https://portfoliojobs.a16z.com/jobs/openai",
+      "company": "Felix",
+      "title": "Associate | Regional Strategy & Operations",
+      "location": "Salary range USD 70,000 - 85,000 / yearHybridMiamiPosted less than 1 day ago",
+      "url": "https://portfoliojobs.a16z.com/jobs/felix",
       "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/openai"
+      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/felix"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Global GTM Strategy Lead (Starlink)",
+      "location": "",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002",
+      "cos": false,
+      "id": "vc:Sequoia:https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002"
     }
   ]
 }
