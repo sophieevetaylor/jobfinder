@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:16:22.552795+00:00",
-  "count": 1,
+  "generated_at": "2026-12-12T10:52:33.817471+00:00",
+  "count": 0,
   "firms": [
     "Sequoia",
     "a16z",
@@ -13,6 +13,10 @@
   ],
   "failures": [
     {
+      "firm": "Lightspeed",
+      "error": "Page.goto: net::ERR_TIMED_OUT at https://jobs.lsvp.com/jobs\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
+    },
+    {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
     },
@@ -21,15 +25,5 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": [
-    {
-      "firm": "Lightspeed",
-      "company": "Lightspeed",
-      "title": "Strategic Finance Manager, Product",
-      "location": "",
-      "url": "https://www.alloy.com/about/jobs/detail?gh_jid=8982140002&gh_jid=8982140002",
-      "cos": false,
-      "id": "vc:Lightspeed:https://www.alloy.com/about/jobs/detail?gh_jid=8982140002&gh_jid=8982140002"
-    }
-  ]
+  "jobs": []
 }
