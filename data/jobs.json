@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T00:58:35.559809+00:00",
-  "count": 0,
+  "generated_at": "2026-12-13T08:58:22.000181+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,15 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "Lightspeed",
+      "company": "Lightspeed",
+      "title": "Strategic Finance Manager, Product",
+      "location": "",
+      "url": "https://www.alloy.com/about/jobs/detail?gh_jid=8982140002&gh_jid=8982140002",
+      "cos": false,
+      "id": "vc:Lightspeed:https://www.alloy.com/about/jobs/detail?gh_jid=8982140002&gh_jid=8982140002"
+    }
+  ]
 }
