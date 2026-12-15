@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:32:31.864658+00:00",
-  "count": 1,
+  "generated_at": "2026-12-15T06:16:53.960809+00:00",
+  "count": 0,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,15 +21,5 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": [
-    {
-      "firm": "General Catalyst",
-      "company": "General Catalyst",
-      "title": "Strategic Finance Lead",
-      "location": "New York, NY, USA",
-      "url": "https://jobs.generalcatalyst.com/companies/traba-2/jobs/102907922-strategic-finance-lead#content",
-      "cos": false,
-      "id": "vc:General Catalyst:https://jobs.generalcatalyst.com/companies/traba-2/jobs/102907922-strategic-finance-lead#content"
-    }
-  ]
+  "jobs": []
 }
