@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:54:52.206407+00:00",
-  "count": 3,
+  "generated_at": "2026-12-16T19:20:42.590385+00:00",
+  "count": 0,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,33 +21,5 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": [
-    {
-      "firm": "Lightspeed",
-      "company": "Aledade",
-      "title": "Director, Strategy & Operations, Care Innovation, Remote",
-      "location": "Salary range USD 162,000 - 218,000 / yearRemoteRemote, United StatesPosted less than 1 day ago",
-      "url": "https://jobs.lsvp.com/jobs/aledade",
-      "cos": false,
-      "id": "vc:Lightspeed:https://jobs.lsvp.com/jobs/aledade"
-    },
-    {
-      "firm": "Lightspeed",
-      "company": "Lightspeed",
-      "title": "Senior Director, GTM Strategy & Operations",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/flex/jobs/4764950005",
-      "cos": false,
-      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4764950005"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "GTM Strategy and Operations, Senior Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/chainguard/jobs/4736287006"
-    }
-  ]
+  "jobs": []
 }
