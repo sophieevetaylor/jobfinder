@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:24:48.933860+00:00",
-  "count": 5,
+  "generated_at": "2026-12-16T13:54:52.206407+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -32,31 +32,13 @@
       "id": "vc:Lightspeed:https://jobs.lsvp.com/jobs/aledade"
     },
     {
-      "firm": "a16z",
-      "company": "Cantina",
-      "title": "Senior Associate, Corporate Development & Strategy",
-      "location": "Salary range USD 170,000 - 190,000 / yearSan Francisco, California, United StatesPosted 1 day ago",
-      "url": "https://portfoliojobs.a16z.com/jobs/airtime",
-      "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/airtime"
-    },
-    {
       "firm": "Lightspeed",
       "company": "Lightspeed",
-      "title": "GTM Strategy and Operations, Senior Manager",
+      "title": "Senior Director, GTM Strategy & Operations",
       "location": "",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
+      "url": "https://job-boards.greenhouse.io/flex/jobs/4764950005",
       "cos": false,
-      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/chainguard/jobs/4736287006"
-    },
-    {
-      "firm": "a16z",
-      "company": "OpenAI",
-      "title": "GTM Strategy & Operations, Technical Success (AAA)",
-      "location": "Salary range USD 239,000 - 265,000 / yearRemoteSan Francisco, California, United StatesPosted 1 day ago",
-      "url": "https://portfoliojobs.a16z.com/jobs/openai",
-      "cos": false,
-      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/openai"
+      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4764950005"
     },
     {
       "firm": "Sequoia",
