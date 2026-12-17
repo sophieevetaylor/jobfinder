@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:20:42.590385+00:00",
-  "count": 0,
+  "generated_at": "2026-12-17T01:40:43.099632+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,24 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "GTM Business Operations, Manager",
+      "location": "",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486956",
+      "cos": false,
+      "id": "vc:Sequoia:https://stripe.com/jobs/search?gh_jid=8486956"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "GTM Strategy and Operations, Senior Manager",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/chainguard/jobs/4736287006"
+    }
+  ]
 }
