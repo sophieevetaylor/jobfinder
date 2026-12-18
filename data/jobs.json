@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:05:00.165394+00:00",
-  "count": 4,
+  "generated_at": "2026-12-18T15:39:10.674780+00:00",
+  "count": 5,
   "firms": [
     "Sequoia",
     "a16z",
@@ -23,15 +23,6 @@
   ],
   "jobs": [
     {
-      "firm": "a16z",
-      "company": "a16z",
-      "title": "Senior Strategy & Operations Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/earnin/jobs/8497025",
-      "cos": false,
-      "id": "vc:a16z:https://job-boards.greenhouse.io/earnin/jobs/8497025"
-    },
-    {
       "firm": "Greylock",
       "company": "Greylock",
       "title": "Founding Strategy & Operations Lead",
@@ -39,6 +30,15 @@
       "url": "https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7",
       "cos": false,
       "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7"
+    },
+    {
+      "firm": "a16z",
+      "company": "Harvey",
+      "title": "Head of Corporate Development",
+      "location": "Salary range USD 250,000 - 350,000 / yearRemoteSan Francisco, California, USAPosted less than 1 day ago",
+      "url": "https://portfoliojobs.a16z.com/jobs/harvey",
+      "cos": false,
+      "id": "vc:a16z:https://portfoliojobs.a16z.com/jobs/harvey"
     },
     {
       "firm": "Sequoia",
@@ -57,6 +57,15 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140",
       "cos": false,
       "id": "vc:Sequoia:https://job-boards.greenhouse.io/reddit/jobs/8498140"
+    },
+    {
+      "firm": "Thrive",
+      "company": "Thrive",
+      "title": "Strategic Finance Business Partner - GTM",
+      "location": "New York, NY, USA",
+      "url": "https://jobs.thrivecap.com/companies/forus-2-e7442a8d-ce6b-4449-af1b-2232293137c3/jobs/103389751-strategic-finance-business-partner-gtm#content",
+      "cos": false,
+      "id": "vc:Thrive:https://jobs.thrivecap.com/companies/forus-2-e7442a8d-ce6b-4449-af1b-2232293137c3/jobs/103389751-strategic-finance-business-partner-gtm#content"
     }
   ]
 }
