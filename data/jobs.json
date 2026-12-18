@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:04:47.330576+00:00",
-  "count": 0,
+  "generated_at": "2026-12-18T09:05:00.165394+00:00",
+  "count": 4,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,42 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "a16z",
+      "company": "a16z",
+      "title": "Senior Strategy & Operations Manager",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/earnin/jobs/8497025",
+      "cos": false,
+      "id": "vc:a16z:https://job-boards.greenhouse.io/earnin/jobs/8497025"
+    },
+    {
+      "firm": "Greylock",
+      "company": "Greylock",
+      "title": "Founding Strategy & Operations Lead",
+      "location": "SAN FRANCISCO, UNITED STATES",
+      "url": "https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7",
+      "cos": false,
+      "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "GTM Strategy and Operations, Senior Manager",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/chainguard/jobs/4736287006"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Revenue Strategy & Operations Lead",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/reddit/jobs/8498140"
+    }
+  ]
 }
