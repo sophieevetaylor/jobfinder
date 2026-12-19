@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T14:55:34.920012+00:00",
-  "count": 2,
+  "generated_at": "2026-12-19T23:41:02.141767+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,15 +22,6 @@
     }
   ],
   "jobs": [
-    {
-      "firm": "Greylock",
-      "company": "Greylock",
-      "title": "Founding Strategy & Operations Lead",
-      "location": "SAN FRANCISCO, UNITED STATES",
-      "url": "https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7",
-      "cos": false,
-      "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=f8bfba3385b2ffbc9de01f4142973ed6d395f7c495c55f850eea7e78a3a288a7"
-    },
     {
       "firm": "Sequoia",
       "company": "Sequoia",
