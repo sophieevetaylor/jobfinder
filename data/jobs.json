@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:43:24.150941+00:00",
-  "count": 1,
+  "generated_at": "2026-12-22T02:30:20.900496+00:00",
+  "count": 0,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,15 +21,5 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": [
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "GTM Strategy and Operations, Senior Manager",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/chainguard/jobs/4736287006"
-    }
-  ]
+  "jobs": []
 }
