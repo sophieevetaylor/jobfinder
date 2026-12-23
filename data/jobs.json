@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T16:32:09.312183+00:00",
-  "count": 0,
+  "generated_at": "2026-12-23T00:55:06.284857+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -21,5 +21,33 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "a16z",
+      "company": "a16z",
+      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+      "location": "",
+      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
+      "cos": false,
+      "id": "vc:a16z:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
+    },
+    {
+      "firm": "Lightspeed",
+      "company": "Lightspeed",
+      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+      "location": "",
+      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
+      "cos": false,
+      "id": "vc:Lightspeed:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+      "location": "",
+      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
+      "cos": false,
+      "id": "vc:Sequoia:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
+    }
+  ]
 }
