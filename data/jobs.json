@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:22:37.627002+00:00",
-  "count": 1,
+  "generated_at": "2026-12-24T01:02:17.804217+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -30,6 +30,15 @@
       "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
       "cos": false,
       "id": "vc:Sequoia:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Strategy & Operations Manager, Annuities",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8997444002",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/ethoslife/jobs/8997444002"
     }
   ]
 }
