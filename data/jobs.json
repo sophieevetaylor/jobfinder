@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:46:17.063470+00:00",
-  "count": 2,
+  "generated_at": "2026-12-24T16:12:46.454735+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,6 +22,15 @@
     }
   ],
   "jobs": [
+    {
+      "firm": "Greylock",
+      "company": "Greylock",
+      "title": "Strategic Finance Lead",
+      "location": "NEW YORK, UNITED STATES",
+      "url": "https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8",
+      "cos": false,
+      "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8"
+    },
     {
       "firm": "Sequoia",
       "company": "Sequoia",
