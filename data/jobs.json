@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T16:19:37.976812+00:00",
-  "count": 2,
+  "generated_at": "2026-12-26T00:46:57.406537+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -30,6 +30,15 @@
       "url": "https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8",
       "cos": false,
       "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+      "location": "",
+      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
+      "cos": false,
+      "id": "vc:Sequoia:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
     },
     {
       "firm": "Sequoia",
