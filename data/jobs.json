@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T19:51:49.088075+00:00",
-  "count": 2,
+  "generated_at": "2026-12-29T03:21:24.296356+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -12,6 +12,10 @@
     "Founders Fund"
   ],
   "failures": [
+    {
+      "firm": "Lightspeed",
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
+    },
     {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
@@ -30,6 +34,15 @@
       "url": "https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8",
       "cos": false,
       "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Strategy & Operations Manager, Annuities",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8997444002",
+      "cos": false,
+      "id": "vc:Sequoia:https://job-boards.greenhouse.io/ethoslife/jobs/8997444002"
     },
     {
       "firm": "a16z",
