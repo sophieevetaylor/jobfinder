@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:59:48.311289+00:00",
+  "generated_at": "2026-12-30T01:45:42.954337+00:00",
   "count": 2,
   "firms": [
     "Sequoia",
@@ -23,6 +23,15 @@
   ],
   "jobs": [
     {
+      "firm": "a16z",
+      "company": "a16z",
+      "title": "Associate, Strategy & Operations",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/tomorrowhealth/jobs/9002978002",
+      "cos": false,
+      "id": "vc:a16z:https://job-boards.greenhouse.io/tomorrowhealth/jobs/9002978002"
+    },
+    {
       "firm": "Greylock",
       "company": "Greylock",
       "title": "Strategic Finance Lead",
@@ -30,15 +39,6 @@
       "url": "https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8",
       "cos": false,
       "id": "vc:Greylock:https://greylock.com/jobs/portfolio-jobs/?job=a6e757a9dd6466f9fdfbdf5b19c5c186efa808b97326ab17df8ae586651c8fe8"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Strategy & Operations Manager, Annuities",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8997444002",
-      "cos": false,
-      "id": "vc:Sequoia:https://job-boards.greenhouse.io/ethoslife/jobs/8997444002"
     }
   ]
 }
