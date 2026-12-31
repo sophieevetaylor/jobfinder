@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:27:36.807200+00:00",
-  "count": 4,
+  "generated_at": "2026-12-31T10:05:20.311004+00:00",
+  "count": 3,
   "firms": [
     "Sequoia",
     "a16z",
@@ -22,15 +22,6 @@
     }
   ],
   "jobs": [
-    {
-      "firm": "a16z",
-      "company": "a16z",
-      "title": "Associate, Strategy & Operations",
-      "location": "",
-      "url": "https://job-boards.greenhouse.io/tomorrowhealth/jobs/9002978002",
-      "cos": false,
-      "id": "vc:a16z:https://job-boards.greenhouse.io/tomorrowhealth/jobs/9002978002"
-    },
     {
       "firm": "Greylock",
       "company": "Greylock",
