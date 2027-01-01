@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:46:27.098071+00:00",
-  "count": 2,
+  "generated_at": "2027-01-01T10:36:13.726230+00:00",
+  "count": 1,
   "firms": [
     "Sequoia",
     "a16z",
@@ -30,15 +30,6 @@
       "url": "https://job-boards.greenhouse.io/flex/jobs/4767626005",
       "cos": false,
       "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4767626005"
-    },
-    {
-      "firm": "Sequoia",
-      "company": "Sequoia",
-      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
-      "location": "",
-      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
-      "cos": false,
-      "id": "vc:Sequoia:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
     }
   ]
 }
