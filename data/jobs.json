@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T01:47:32.218091+00:00",
-  "count": 0,
+  "generated_at": "2027-01-02T09:51:08.908351+00:00",
+  "count": 2,
   "firms": [
     "Sequoia",
     "a16z",
@@ -13,10 +13,6 @@
   ],
   "failures": [
     {
-      "firm": "Lightspeed",
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://jobs.lsvp.com/jobs\", waiting until \"domcontentloaded\"\n"
-    },
-    {
       "firm": "Index Ventures",
       "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://jobs.indexventures.com/jobs\nCall log:\nnavigating to \"https://jobs.indexventures.com/jobs\", waiting until \"domcontentloaded\"\n"
     },
@@ -25,5 +21,24 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.foundersfund.com/jobs\nCall log:\nnavigating to \"https://jobs.foundersfund.com/jobs\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "firm": "Lightspeed",
+      "company": "Lightspeed",
+      "title": "Senior Director, Strategic Finance",
+      "location": "",
+      "url": "https://job-boards.greenhouse.io/flex/jobs/4767626005",
+      "cos": false,
+      "id": "vc:Lightspeed:https://job-boards.greenhouse.io/flex/jobs/4767626005"
+    },
+    {
+      "firm": "Sequoia",
+      "company": "Sequoia",
+      "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+      "location": "",
+      "url": "https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006",
+      "cos": false,
+      "id": "vc:Sequoia:https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006"
+    }
+  ]
 }
